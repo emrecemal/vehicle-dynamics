@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+casadi
+# acados is built from source (https://docs.acados.org/installation/) and its Python interface is
+# installed into the venv:  pip install -e $ACADOS_SOURCE_DIR/interfaces/acados_template
+# Needed in the shell: ACADOS_SOURCE_DIR and DYLD_LIBRARY_PATH (macOS) / LD_LIBRARY_PATH (Linux) -> $ACADOS_SOURCE_DIR/lib
